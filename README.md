@@ -75,3 +75,4 @@ Yes. Add files to the queue, assign a Look to each entry in the queue list, and 
 Topaz Studio 2 is a product of Topaz Labs. Windows is a trademark of Microsoft Corporation. Camera and lens names referenced in profile data remain the property of their respective manufacturers.
 
 <!-- m:9b19bfaf07 -->
+
